@@ -1,0 +1,407 @@
+{
+    "auxiliary": {
+        "availablePages": "65819 MB",
+        "availableRam": "18167 MB",
+        "availableVirtualMemory": "N/A",
+        "cores": 16,
+        "cpuAgentCount": 0,
+        "cpuFamily": 25,
+        "cpuModel": 116,
+        "cpuModelName": "AMD Ryzen 7 PRO 7840U w/ Radeon 780M Graphics",
+        "cpuTopology": [
+            [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            [
+                0,
+                1,
+                0,
+                0,
+                0,
+                0
+            ],
+            [
+                0,
+                2,
+                0,
+                0,
+                0,
+                0
+            ],
+            [
+                0,
+                3,
+                0,
+                0,
+                0,
+                0
+            ],
+            [
+                0,
+                4,
+                0,
+                0,
+                0,
+                0
+            ],
+            [
+                0,
+                5,
+                0,
+                0,
+                0,
+                0
+            ],
+            [
+                0,
+                6,
+                0,
+                0,
+                0,
+                0
+            ],
+            [
+                0,
+                7,
+                0,
+                0,
+                0,
+                0
+            ],
+            [
+                0,
+                8,
+                0,
+                0,
+                0,
+                0
+            ],
+            [
+                0,
+                9,
+                0,
+                0,
+                0,
+                0
+            ],
+            [
+                0,
+                10,
+                0,
+                0,
+                0,
+                0
+            ],
+            [
+                0,
+                11,
+                0,
+                0,
+                0,
+                0
+            ],
+            [
+                0,
+                12,
+                0,
+                0,
+                0,
+                0
+            ],
+            [
+                0,
+                13,
+                0,
+                0,
+                0,
+                0
+            ],
+            [
+                0,
+                14,
+                0,
+                0,
+                0,
+                0
+            ],
+            [
+                0,
+                15,
+                0,
+                0,
+                0,
+                0
+            ]
+        ],
+        "eventColumnIds": [
+            {
+                "category": 1,
+                "categoryName": "CPU PROFILE",
+                "events": [
+                    {
+                        "callstack": true,
+                        "category": 1,
+                        "cmask": 0,
+                        "description": "CPU Time is the time in which the CPU core is executing the code.",
+                        "encodedId": 562949953478656,
+                        "eventCategory": 2,
+                        "expression": "",
+                        "frequency": 0,
+                        "hwEventId": 57344,
+                        "interval": 1,
+                        "invCmask": false,
+                        "isFrequencyMode": false,
+                        "isRawEvent": true,
+                        "isTimeSeriesData": true,
+                        "name": "CPU_TIME",
+                        "opDispatchedCount": false,
+                        "osMode": false,
+                        "samples": 0,
+                        "threshold": 0,
+                        "traceMode": 0,
+                        "unit": "",
+                        "unitMask": 0,
+                        "usrMode": false
+                    }
+                ]
+            }
+        ],
+        "guest": false,
+        "guestKallsyms": "",
+        "guestKmodules": "",
+        "guestPid": 255,
+        "guestSymPaths": "",
+        "host": false,
+        "hypervisorEnabled": false,
+        "hypervisorVendor": "",
+        "ibsIdentifiers": 3071,
+        "ibsOpSampling": false,
+        "isCacheline": false,
+        "isFreqMode": false,
+        "issmtEnabled": true,
+        "onlineCores": 16,
+        "osName": "Linux Ubuntu 24.04.3 LTS-64 Kernel:6.8.0-88-generic",
+        "p0Freq": 5132000,
+        "profScope": "Single Application",
+        "profiledPids": "28811",
+        "totalPages": "65819 MB",
+        "totalRam": "30726 MB",
+        "totalVirtualMemory": "33554431 MB"
+    },
+    "categoriesCollected": [
+        "cpu",
+        "openmp"
+    ],
+    "collectCommand": "./AMDuProfCLI collect --trace openmp --config tbp -o myapp_perf ./test",
+    "collection": {
+        "branch-filter": 511,
+        "callstack": {
+            "callstackSize": 1024,
+            "fpo": false,
+            "interval": 1,
+            "scope": 1,
+            "unwindDepth": 32
+        },
+        "dataBufferCount": 0,
+        "events": {
+            "configName": "Custom Profile",
+            "configType": 4100,
+            "cpuTraceSourceMask": 0,
+            "ibsEvents": {
+                "cacheAnalysis": false,
+                "fetch": false,
+                "fetchCallstack": true,
+                "fetchInterval": 0,
+                "fetchL3Miss": false,
+                "loadStoreOnly": false,
+                "op": false,
+                "opCallstack": true,
+                "opCycleCount": false,
+                "opInterval": 0,
+                "opL3Miss": false,
+                "randomize": true
+            },
+            "pmcEvents": null,
+            "predefinedProfileType": 3,
+            "samplingModeMask": 1,
+            "timerCallstack": true,
+            "timerInterval": 1.0,
+            "timerSamplingMode": 1
+        },
+        "flags": {
+            "cssDefaultValues": false,
+            "defaultBranchAnalysis": false,
+            "hasCallstack": false,
+            "isThreadConcurrency": false,
+            "maxDataFileSize": 0,
+            "perEventCSSDefault": false,
+            "profileMpi": false,
+            "pythonTraceOptions": false,
+            "traceMpi": false,
+            "traceMpiMode": 0,
+            "traceOpenmp": true,
+            "traceOpenmpMode": 1,
+            "traceOpenmpType": 2
+        },
+        "globalFrequency": 0,
+        "globalSamplingInterval": 0,
+        "hostP0Freqs": [
+            {
+                "host": "aiden",
+                "p0Freq": 3301.0
+            }
+        ],
+        "hotspotsProfilingSignal": 27,
+        "lbr": false,
+        "livePower": null,
+        "mmapBuffer": 0,
+        "profileConfigFiles": [
+            "tbp"
+        ],
+        "schedule": {
+            "categoryDurations": [
+                {
+                    "category": 1,
+                    "categoryName": "CPU PROFILE",
+                    "end": 3359810016645,
+                    "start": 3346240908936,
+                    "type": 0
+                }
+            ],
+            "elapsed": 13570,
+            "end": 3359810016645,
+            "endTs": "Fri Dec  5 01:04:21 2025",
+            "hostDurations": [
+                {
+                    "end": 3359810016645,
+                    "host": "aiden",
+                    "start": 3346240908936
+                }
+            ],
+            "profileCollectionDataLimitType": 0,
+            "profileDuration": 0,
+            "start": 3346240908936,
+            "startDelay": 0,
+            "startTs": "Fri Dec  5 01:04:07 2025",
+            "type": 2
+        },
+        "sessionVersion": 7,
+        "target": {
+            "appArgs": "",
+            "coreAffinity": "FFFF",
+            "coreMask": "FFFF",
+            "gpuCollectAgentVersion": 0,
+            "gpuFamily": "",
+            "gpuRocprofVersion": 0,
+            "launchApp": "./test",
+            "profileCores": false,
+            "systemWide": false,
+            "terminateApp": false,
+            "workingDir": "/home/aiden/Desktop/PhD/1d-rad-solver"
+        }
+    },
+    "deviceInfo": {
+        "keys": [
+            0
+        ],
+        "values": [
+            {
+                "keys": [
+                    0,
+                    13,
+                    2,
+                    11,
+                    9,
+                    7,
+                    5,
+                    3,
+                    14,
+                    1,
+                    12,
+                    10,
+                    8,
+                    6,
+                    4,
+                    15
+                ],
+                "values": [
+                    [
+                        400000,
+                        5132000
+                    ],
+                    [
+                        400000,
+                        5132000
+                    ],
+                    [
+                        400000,
+                        5132000
+                    ],
+                    [
+                        400000,
+                        5132000
+                    ],
+                    [
+                        400000,
+                        5132000
+                    ],
+                    [
+                        400000,
+                        5132000
+                    ],
+                    [
+                        400000,
+                        5132000
+                    ],
+                    [
+                        400000,
+                        5132000
+                    ],
+                    [
+                        400000,
+                        5132000
+                    ],
+                    [
+                        400000,
+                        5132000
+                    ],
+                    [
+                        400000,
+                        5132000
+                    ],
+                    [
+                        400000,
+                        5132000
+                    ],
+                    [
+                        400000,
+                        5132000
+                    ],
+                    [
+                        400000,
+                        5132000
+                    ],
+                    [
+                        400000,
+                        5132000
+                    ],
+                    [
+                        400000,
+                        5132000
+                    ]
+                ]
+            }
+        ]
+    },
+    "hpc": {
+        "hostName": "aiden"
+    },
+    "profileType": 513,
+    "reportCommand": "",
+    "translateCommand": ""
+}
